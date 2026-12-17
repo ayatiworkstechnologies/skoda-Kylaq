@@ -105,7 +105,7 @@ function renderHtmlError(int $status, string $message): void
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Request Error | Škoda Kushaq</title>
+  <title>Request Error | Škoda Kylaq</title>
   <link rel="icon" type="image/png" sizes="300x300" href="../images/skoda-fav.png">
   <link rel="stylesheet" href="../css/styles.css">
 </head>
@@ -119,7 +119,7 @@ function renderHtmlError(int $status, string $message): void
         <span>Please check your details</span>
         <p>Return to the page and submit the test-drive form again, or call us directly.</p>
       </div>
-      <a class="pill pill-primary thank-you-button" href="../index.html">Back to Kushaq</a>
+      <a class="pill pill-primary thank-you-button" href="../index.html">Back to Kylaq</a>
     </section>
   </main>
 </body>

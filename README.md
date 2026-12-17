@@ -1,4 +1,4 @@
-# Škoda Kushaq – Raipur Landing Page
+# Škoda Kylaq – Raipur Landing Page
 
 Pure HTML/CSS landing page (no JavaScript) with a PHP endpoint for the test-drive form.
 
