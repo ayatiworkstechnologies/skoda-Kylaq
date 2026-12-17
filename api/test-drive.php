@@ -33,7 +33,7 @@ if (!empty($form['website'])) {
     exit;
 }
 
-$endpoint = 'https://api.ayatiworks.com/api/v1/public/skoda-slavia/škoda_kylaq_-_book_a_test_drive/records';
+$endpoint = 'https://api.ayatiworks.com/api/v1/public/skoda-slavia/%C5%A1koda_kylaq_-_book_a_test_drive/records';
 $apiKey = 'cdf76e34f15e682a275ff49b5b4313fc209a3df302d2308b62547d381d8b4a3d';
 
 $payload = [
